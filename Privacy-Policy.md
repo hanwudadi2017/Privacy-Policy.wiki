@@ -132,4 +132,4 @@ We may update this Privacy Policy to reflect changes in our Information processi
 
 10. Contact Us/Get any Questions
 
-If you have any questions or comments concerning this Privacy Policy, you are most welcomed to send us an email at (gamemaster2008@163.com).
+If you have any questions or comments concerning this Privacy Policy, you are most welcomed to send us an email at (lovetheworld2017@163.com).
